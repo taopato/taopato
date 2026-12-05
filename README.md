@@ -1,6 +1,6 @@
 # Tarık Çetintürk
 
-I'm a backend developer working mainly with C# and ASP.NET Core. I build APIs and data models for web and mobile products, and I like working through the details that make a feature dependable, from transaction rules to deployment.
+I'm a backend developer working mainly with C# and ASP.NET Core. I build APIs and data models for web and mobile products,, from recording expenses and payments to shipping the services that handle them.
 
 ## Selected work
 
@@ -9,11 +9,11 @@ I'm a backend developer working mainly with C# and ASP.NET Core. I build APIs an
 
 **BuiltWhys** is my Python workflow for producing short explainer videos. It brings research notes, animation rendering, and review together before a video is published.
 
-**Gezzenti** is a travel product I've worked on alongside Roomora. [Explore Gezzenti](https://gezzenti.com/)
+**Other projects** include [Gezzenti](https://gezzenti.com/), a travel product, and [Repair Town](https://takosware.com/repairtown/), a Unity game about running a neighborhood repair shop.
 
 ## What I work with
 
-- **Backend and data** — C#, ASP.NET Core, Entity Framework Core, PostgreSQL
+- **Backend and data** — C#, ASP.NET Core, Entity Framework Core, SQL Server
 - **Automation and deployment** — Python, FastAPI, Docker, GitHub Actions
 - **Web and mobile** — React, React Native, Expo
 
