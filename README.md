@@ -1,6 +1,6 @@
 # Tarık Çetintürk
 
-I'm a mid-level .NET backend and mobile app developer in Istanbul, Turkey, and the founder of [Takosware](https://takosware.com/en/). From 2024 to 2026 I worked on the backend of Kamyoon, a transport management platform. I also build my own products, including Makasio and Roomora.
+I'm a mid-level .NET backend and mobile app developer in Edremit, Balıkesir, Turkey, and the founder of [Takosware](https://takosware.com/en/). From 2024 to 2026 I worked on the backend of Kamyoon, a transport management platform. I also build my own products, including Makasio and Roomora.
 
 ## Selected work
 
